@@ -1,16 +1,16 @@
-## Hi there 👋
+Hi, I'm Zahra 👋
+Mathematician turned bioinformatician, based in Stockholm 🇸🇪
 
-<!--
-**zahraalimoradzadeh/zahraalimoradzadeh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🧬 Bioinformatician / Pipeline Developer (intern) at the Sagredo Lab, Stockholm University: building RNA-seq and RNA-editing pipelines on HPC (PDC/NAISS, Slurm)
+🎓 MSc Mathematics, KTH and Stockholm University. Thesis: Model-Based vs Model-Free Reinforcement Learning for the Linear Quadratic Regulator: An Asymptotic Analysis
+🔬 Interests: computational biology, machine learning, reinforcement learning and control, mathematical modelling
+🌱 Currently learning: workflow managers (Snakemake/Nextflow), Docker, and reproducible research practices
+📫 Contact: zahra.alimoradzadeh@gmail.com
+🛠️ Tools & skills
+Languages: Python · Bash · Macaulay2  
+Bioinformatics: RNA-seq analysis · variant calling · RNA-editing detection · HPC/Slurm  
+ML & math: machine learning · deep learning · reinforcement learning · optimization · numerical methods · linear algebra
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Featured work
+🧬 RNA-editing pipeline: RNA-seq processing and editing-site detection on HPC (coming soon)
+🤖 LQR reinforcement learning: code from my MSc thesis comparing model-based and model-free RL (coming soon)
